@@ -1,0 +1,21 @@
+{
+  "name": "yazio-api-wrapper",
+  "version": "1.0.0",
+  "description": "TypeScript wrapper for Yazio API using Bun",
+  "main": "dist/index.js",
+  "type": "module",
+  "scripts": {
+    "build": "bun build src/index.ts --outdir dist --target node",
+    "dev": "bun run src/index.ts",
+    "serve": "bun run src/server.ts",
+    "start": "bun run src/server.ts",
+    "test": "bun test"
+  },
+  "keywords": ["yazio", "api", "wrapper", "typescript", "bun"],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/bun": "latest",
+    "typescript": "^5.0.0"
+  }
+}
